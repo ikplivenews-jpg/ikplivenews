@@ -1,317 +1,366 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>IKP Live News | Insaniyat Ki Pahel</title>
+<title>IKP Live News | Insaniyat Ki Pahel</title>
 
-  <meta name="description"
-        content="IKP Live News - Insaniyat Ki Pahel. Latest news, local news and social updates.">
+<meta name="description" content="IKP Live News - Insaniyat Ki Pahel. Sach, Seva aur Samaj ki Awaaz.">
 
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: Arial, sans-serif;
-    }
+<style>
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+  font-family:Arial,sans-serif;
+}
 
-    body {
-      background: #f5f7fa;
-      color: #222;
-    }
+html{
+  scroll-behavior:smooth;
+}
 
-    header {
-      background: #ffffff;
-      padding: 15px 20px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.12);
-      position: sticky;
-      top: 0;
-      z-index: 10;
-    }
+body{
+  background:#f4f7fb;
+  color:#222;
+}
 
-    .header-box {
-      max-width: 1100px;
-      margin: auto;
-      display: flex;
-      align-items: center;
-      gap: 15px;
-    }
+/* HEADER */
+header{
+  background:white;
+  padding:12px 15px;
+  box-shadow:0 2px 10px rgba(0,0,0,.15);
+  position:sticky;
+  top:0;
+  z-index:100;
+}
 
-    .logo {
-      width: 70px;
-      height: 70px;
-      object-fit: contain;
-      border-radius: 12px;
-    }
+.header-box{
+  max-width:1100px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
 
-    .brand h1 {
-      font-size: 25px;
-      color: #123f7a;
-    }
+.logo{
+  width:65px;
+  height:65px;
+  object-fit:contain;
+  border-radius:12px;
+}
 
-    .brand p {
-      color: #555;
-      margin-top: 4px;
-      font-size: 14px;
-    }
+.brand h1{
+  color:#123f7a;
+  font-size:25px;
+}
 
-    nav {
-      background: #123f7a;
-      padding: 12px;
-      text-align: center;
-    }
+.brand p{
+  color:#555;
+  font-size:14px;
+  margin-top:4px;
+}
 
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin: 0 12px;
-      font-weight: bold;
-    }
+/* NAVIGATION */
+nav{
+  background:#123f7a;
+  padding:13px 8px;
+  text-align:center;
+  position:sticky;
+  top:89px;
+  z-index:90;
+}
 
-    .hero {
-      background: linear-gradient(135deg, #123f7a, #1769aa);
-      color: white;
-      text-align: center;
-      padding: 55px 20px;
-    }
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:0 10px;
+  font-weight:bold;
+  font-size:15px;
+}
 
-    .hero h2 {
-      font-size: 38px;
-      margin-bottom: 12px;
-    }
+/* HERO */
+.hero{
+  background:linear-gradient(135deg,#123f7a,#1769aa);
+  color:white;
+  text-align:center;
+  padding:65px 20px;
+}
 
-    .hero p {
-      font-size: 18px;
-    }
+.hero h2{
+  font-size:40px;
+  margin-bottom:12px;
+}
 
-    .container {
-      max-width: 1100px;
-      margin: auto;
-      padding: 35px 20px;
-    }
+.hero p{
+  font-size:19px;
+}
 
-    .title {
-      text-align: center;
-      margin-bottom: 25px;
-      color: #123f7a;
-    }
+/* CONTAINER */
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:40px 20px;
+}
 
-    .news-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 20px;
-    }
+.title{
+  text-align:center;
+  color:#123f7a;
+  margin-bottom:25px;
+  font-size:28px;
+}
 
-    .news-card {
-      background: white;
-      padding: 22px;
-      border-radius: 12px;
-      box-shadow: 0 3px 12px rgba(0,0,0,0.08);
-    }
+/* NEWS */
+.news-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:22px;
+}
 
-    .news-card h3 {
-      color: #123f7a;
-      margin-bottom: 10px;
-    }
+.news-card{
+  background:white;
+  padding:25px;
+  border-radius:14px;
+  box-shadow:0 4px 15px rgba(0,0,0,.09);
+  border-top:4px solid #123f7a;
+}
 
-    .news-card p {
-      color: #555;
-      line-height: 1.6;
-    }
+.news-card h3{
+  color:#123f7a;
+  margin-bottom:12px;
+  font-size:21px;
+}
 
-    .about {
-      background: white;
-      padding: 30px;
-      border-radius: 12px;
-      margin-top: 35px;
-      line-height: 1.8;
-      box-shadow: 0 3px 12px rgba(0,0,0,0.08);
-    }
+.news-card p{
+  color:#555;
+  line-height:1.7;
+}
 
-    .contact {
-      text-align: center;
-      background: #eaf2fb;
-      padding: 35px 20px;
-      margin-top: 35px;
-    }
+/* ABOUT */
+.about{
+  background:white;
+  padding:30px;
+  border-radius:14px;
+  box-shadow:0 4px 15px rgba(0,0,0,.09);
+  line-height:1.8;
+}
 
-    .contact a {
-      display: inline-block;
-      margin-top: 15px;
-      background: #123f7a;
-      color: white;
-      padding: 12px 25px;
-      border-radius: 8px;
-      text-decoration: none;
-    }
+.about p{
+  margin-bottom:15px;
+}
 
-    footer {
-      background: #123f7a;
-      color: white;
-      text-align: center;
-      padding: 25px 15px;
-      margin-top: 30px;
-    }
+/* CONTACT */
+.contact{
+  text-align:center;
+  background:#e8f1fb;
+  padding:45px 20px;
+}
 
-    footer p {
-      margin: 6px;
-    }
+.contact h2{
+  color:#123f7a;
+  margin-bottom:10px;
+}
 
-    @media (max-width: 600px) {
-      .header-box {
-        align-items: center;
-      }
+.contact a{
+  display:inline-block;
+  margin-top:18px;
+  background:#123f7a;
+  color:white;
+  padding:13px 28px;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:bold;
+}
 
-      .logo {
-        width: 55px;
-        height: 55px;
-      }
+/* FOOTER */
+footer{
+  background:#123f7a;
+  color:white;
+  text-align:center;
+  padding:28px 15px;
+}
 
-      .brand h1 {
-        font-size: 20px;
-      }
+footer p{
+  margin:7px;
+}
 
-      nav a {
-        margin: 0 6px;
-        font-size: 14px;
-      }
+/* MOBILE */
+@media(max-width:600px){
 
-      .hero h2 {
-        font-size: 28px;
-      }
-    }
-  </style>
+  .logo{
+    width:55px;
+    height:55px;
+  }
+
+  .brand h1{
+    font-size:20px;
+  }
+
+  .brand p{
+    font-size:12px;
+  }
+
+  nav{
+    top:79px;
+  }
+
+  nav a{
+    margin:0 5px;
+    font-size:13px;
+  }
+
+  .hero{
+    padding:50px 15px;
+  }
+
+  .hero h2{
+    font-size:29px;
+  }
+
+  .hero p{
+    font-size:16px;
+    line-height:1.6;
+  }
+
+  .container{
+    padding:30px 15px;
+  }
+
+  .title{
+    font-size:25px;
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <!-- HEADER -->
-  <header>
-    <div class="header-box">
+<!-- HEADER -->
+<header>
+  <div class="header-box">
 
-      <!-- Apna logo yahan lagega -->
-      <img src="logo.png"
-           alt="IKP Live News Logo"
-           class="logo">
+    <img
+      src="756043958_1397708612175996_6698093387975399947_n.webp"
+      alt="IKP Live News Logo"
+      class="logo"
+    >
 
-      <div class="brand">
-        <h1>IKP Live News</h1>
-        <p>Insaniyat Ki Pahel</p>
-      </div>
-
-    </div>
-  </header>
-
-
-  <!-- MENU -->
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#news">News</a>
-    <a href="#about">About Us</a>
-    <a href="#contact">Contact</a>
-  </nav>
-
-
-  <!-- HERO -->
-  <section class="hero" id="home">
-    <h2>IKP Live News</h2>
-    <p>Insaniyat Ki Pahel – Sach, Seva aur Samaj ki Awaaz</p>
-  </section>
-
-
-  <!-- NEWS -->
-  <section class="container" id="news">
-
-    <h2 class="title">Latest News</h2>
-
-    <div class="news-grid">
-
-      <div class="news-card">
-        <h3>Local News</h3>
-        <p>
-          Ahmedabad aur aas-paas ki important local news
-          yahan update ki jayegi.
-        </p>
-      </div>
-
-      <div class="news-card">
-        <h3>Samajik Seva</h3>
-        <p>
-          Insaniyat Ki Pahel ke social work aur seva se judi
-          jaankari yahan milegi.
-        </p>
-      </div>
-
-      <div class="news-card">
-        <h3>Breaking News</h3>
-        <p>
-          Latest aur important news updates ke liye
-          IKP Live News se jude rahiye.
-        </p>
-      </div>
-
+    <div class="brand">
+      <h1>IKP Live News</h1>
+      <p>Insaniyat Ki Pahel</p>
     </div>
 
-  </section>
+  </div>
+</header>
 
 
-  <!-- ABOUT -->
-  <section class="container" id="about">
+<!-- MENU -->
+<nav>
+  <a href="#home">Home</a>
+  <a href="#news">News</a>
+  <a href="#about">About Us</a>
+  <a href="#contact">Contact</a>
+</nav>
 
-    <div class="about">
 
-      <h2 class="title">About IKP Live News</h2>
+<!-- HOME -->
+<section class="hero" id="home">
+  <h2>IKP Live News</h2>
+  <p>Insaniyat Ki Pahel – Sach, Seva aur Samaj ki Awaaz</p>
+</section>
 
+
+<!-- NEWS -->
+<section class="container" id="news">
+
+  <h2 class="title">Latest News</h2>
+
+  <div class="news-grid">
+
+    <div class="news-card">
+      <h3>📰 Local News</h3>
       <p>
-        <b>IKP Live News</b> ka full name
-        <b>Insaniyat Ki Pahel</b> hai.
+        Ahmedabad aur aas-paas ki important local news
+        yahan update ki jayegi.
       </p>
-
-      <p>
-        Hamara maksad samaj se judi important khabron,
-        local updates aur samajik seva ki jaankari
-        logon tak pahunchana hai.
-      </p>
-
-      <p>
-        <b>Insaniyat Ki Pahel</b> ke madhyam se
-        insaniyat, seva aur samajik jagrukta ko badhava
-        dene ka prayas kiya jata hai.
-      </p>
-
     </div>
 
-  </section>
+    <div class="news-card">
+      <h3>🤝 Samajik Seva</h3>
+      <p>
+        Insaniyat Ki Pahel ke social work aur seva se judi
+        jaankari yahan milegi.
+      </p>
+    </div>
+
+    <div class="news-card">
+      <h3>🔴 Breaking News</h3>
+      <p>
+        Latest aur important news updates ke liye
+        IKP Live News se jude rahiye.
+      </p>
+    </div>
+
+  </div>
+
+</section>
 
 
-  <!-- CONTACT -->
-  <section class="contact" id="contact">
+<!-- ABOUT -->
+<section class="container" id="about">
 
-    <h2>Contact Us</h2>
+  <div class="about">
 
-    <p style="margin-top:10px;">
-      IKP Live News – Insaniyat Ki Pahel
+    <h2 class="title">About IKP Live News</h2>
+
+    <p>
+      <b>IKP Live News</b> ka full name
+      <b>Insaniyat Ki Pahel</b> hai.
     </p>
 
-    <a href="mailto:ikplivenews@gmail.com">
-      Email Us
-    </a>
+    <p>
+      Hamara maksad samaj se judi important khabron,
+      local updates aur samajik seva ki jaankari
+      logon tak pahunchana hai.
+    </p>
 
-  </section>
+    <p>
+      <b>Insaniyat Ki Pahel</b> ke madhyam se
+      insaniyat, seva aur samajik jagrukta ko badhava
+      dene ka prayas kiya jata hai.
+    </p>
+
+  </div>
+
+</section>
 
 
-  <!-- FOOTER -->
-  <footer>
+<!-- CONTACT -->
+<section class="contact" id="contact">
 
-    <p><b>IKP Live News</b></p>
+  <h2>Contact Us</h2>
 
-    <p>Insaniyat Ki Pahel</p>
+  <p style="margin-top:10px;">
+    IKP Live News – Insaniyat Ki Pahel
+  </p>
 
-    <p>© 2026 IKP Live News. All Rights Reserved.</p>
+  <a href="mailto:ikplivenews@gmail.com">
+    Email Us
+  </a>
 
-  </footer>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+  <p><b>IKP Live News</b></p>
+
+  <p>Insaniyat Ki Pahel</p>
+
+  <p>© 2026 IKP Live News. All Rights Reserved.</p>
+
+</footer>
 
 </body>
-  </html>
+</html>
